@@ -54,7 +54,7 @@ export default function Home() {
         <div className="hero-copy">
           <span className="eyebrow">
             <RadioTower size={15} />
-            BUILT FOR LIVE STREAMERS
+            NUPLINK · LIVE STREAM TOOLS
           </span>
 
           <h1>
