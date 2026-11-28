@@ -3,6 +3,7 @@ import { Navigate, Route, Routes } from "react-router-dom";
 import { NupHubProfileRoute } from "./components/NupHubProfileRoute";
 import { ProtectedRoute } from "./components/ProtectedRoute";
 import Home from "./pages/Home";
+import Launcher from "./pages/Launcher";
 import Login from "./pages/Login";
 import Signup from "./pages/Signup";
 import AuthCallback from "./pages/AuthCallback";
@@ -35,7 +36,8 @@ function NupHubAppRoute({ children }: { children: React.ReactNode }) {
 export default function App() {
   return (
     <Routes>
-      <Route path="/" element={<Home />} />
+      <Route path="/" element={<Launcher />} />
+      <Route path="/stream" element={<Home />} />
       <Route path="/how-it-works" element={<HowItWorksPage />} />
       <Route path="/features" element={<FeaturesPage />} />
       <Route path="/obs" element={<ObsPage />} />
