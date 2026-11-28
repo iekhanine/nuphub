@@ -5,5 +5,12 @@
       "source": "/((?!api/|assets/|src/|@vite/|@react-refresh|node_modules/).*)",
       "destination": "/index.html"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/pair",
+      "destination": "https://myhub.nuphub.com/pair",
+      "permanent": false
+    }
   ]
 }
